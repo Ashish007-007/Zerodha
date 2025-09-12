@@ -1,2 +1,3 @@
 # Zerodha
+Stock Trading Platform
 
