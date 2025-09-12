@@ -1,3 +1,2 @@
 # Stock Trading Platform
--Inspired by Zerodha
-
+-Inspired by Zerodha.
